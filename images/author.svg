@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="530" viewBox="0 0 400 530">
+  <defs>
+    <linearGradient id="abg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#15101a"/>
+      <stop offset="100%" style="stop-color:#0d0812"/>
+    </linearGradient>
+    <radialGradient id="aglow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#b44dff;stop-opacity:0.08"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </radialGradient>
+    <filter id="aneon">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur"/>
+    </filter>
+  </defs>
+  <rect width="400" height="530" rx="22" fill="url(#abg)"/>
+  <rect width="400" height="530" rx="22" fill="url(#aglow)"/>
+  <!-- Silhouette placeholder -->
+  <circle cx="200" cy="180" r="70" fill="#1a1525" stroke="#b44dff" stroke-width="0.8" opacity="0.5"/>
+  <circle cx="200" cy="180" r="70" fill="none" stroke="#b44dff" stroke-width="0.3" opacity="0.3" stroke-dasharray="4 4"/>
+  <text x="200" y="185" font-family="Georgia, serif" font-size="40" fill="#b44dff" text-anchor="middle" opacity="0.4">A</text>
+  <ellipse cx="200" cy="330" rx="80" ry="95" fill="#1a1525" stroke="#b44dff" stroke-width="0.5" opacity="0.3"/>
+  <!-- Name -->
+  <text x="200" y="460" font-family="Georgia, serif" font-size="18" fill="#e8e6f0" text-anchor="middle" font-style="italic">Andreea</text>
+  <text x="200" y="488" font-family="Georgia, serif" font-size="18" fill="#e8e6f0" text-anchor="middle" font-style="italic">Buiuc-Țipișcă</text>
+  <!-- Decorative line -->
+  <line x1="140" y1="510" x2="260" y2="510" stroke="#ff2d8a" stroke-width="1" opacity="0.3"/>
+</svg>

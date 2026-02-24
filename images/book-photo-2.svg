@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="375" viewBox="0 0 500 375">
+  <defs>
+    <linearGradient id="p2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#100e18"/>
+      <stop offset="100%" style="stop-color:#0b0910"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="375" rx="14" fill="url(#p2bg)"/>
+  <!-- Open book pages -->
+  <path d="M150 130 Q250 150 250 280 L150 280 Z" fill="#1a1525" stroke="#00d4ff" stroke-width="0.5" opacity="0.4"/>
+  <path d="M350 130 Q250 150 250 280 L350 280 Z" fill="#1a1525" stroke="#00d4ff" stroke-width="0.5" opacity="0.4"/>
+  <!-- Text lines on pages -->
+  <line x1="170" y1="170" x2="240" y2="175" stroke="#6b6680" stroke-width="0.8" opacity="0.3"/>
+  <line x1="172" y1="185" x2="235" y2="190" stroke="#6b6680" stroke-width="0.8" opacity="0.25"/>
+  <line x1="175" y1="200" x2="238" y2="205" stroke="#6b6680" stroke-width="0.8" opacity="0.2"/>
+  <line x1="177" y1="215" x2="240" y2="218" stroke="#6b6680" stroke-width="0.8" opacity="0.25"/>
+  <line x1="260" y1="175" x2="330" y2="170" stroke="#6b6680" stroke-width="0.8" opacity="0.3"/>
+  <line x1="258" y1="190" x2="328" y2="185" stroke="#6b6680" stroke-width="0.8" opacity="0.25"/>
+  <line x1="260" y1="205" x2="325" y2="200" stroke="#6b6680" stroke-width="0.8" opacity="0.2"/>
+  <line x1="258" y1="218" x2="327" y2="215" stroke="#6b6680" stroke-width="0.8" opacity="0.25"/>
+  <!-- Spine glow -->
+  <line x1="250" y1="140" x2="250" y2="280" stroke="#b44dff" stroke-width="1" opacity="0.3"/>
+  <!-- Sparkles -->
+  <circle cx="130" cy="100" r="1.5" fill="#ff2d8a" opacity="0.3"/>
+  <circle cx="370" cy="110" r="1" fill="#b44dff" opacity="0.4"/>
+  <circle cx="400" cy="300" r="1.5" fill="#00d4ff" opacity="0.3"/>
+  <text x="250" y="340" font-family="sans-serif" font-size="11" fill="#6b6680" text-anchor="middle">Pagini din carte</text>
+</svg>
