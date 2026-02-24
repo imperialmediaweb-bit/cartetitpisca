@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comandă confirmată – Am scris despre tine!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .result-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        .result-card {
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: 60px 48px;
+            max-width: 520px;
+            width: 100%;
+            text-align: center;
+        }
+        .result-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            margin: 0 auto 24px;
+            background: rgba(74, 222, 128, 0.15);
+            color: #4ade80;
+            box-shadow: 0 0 30px rgba(74, 222, 128, 0.2);
+        }
+        .result-card h1 {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+            color: var(--color-text);
+        }
+        .result-card p {
+            color: var(--color-text-light);
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+        .result-card .btn {
+            margin-top: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-page">
+        <div class="result-card">
+            <div class="result-icon">✓</div>
+            <h1>Plata a fost efectuată cu succes!</h1>
+            <p>Mulțumim pentru comandă! Cartea <em>„Am scris despre tine!"</em> va fi expediată în cel mai scurt timp.</p>
+            <p>Vei primi un email de confirmare cu detaliile comenzii.</p>
+            <a href="index.html" class="btn btn-primary">Înapoi la pagina principală</a>
+        </div>
+    </div>
+</body>
+</html>

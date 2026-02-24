@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plată anulată – Am scris despre tine!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .result-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        .result-card {
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: 60px 48px;
+            max-width: 520px;
+            width: 100%;
+            text-align: center;
+        }
+        .result-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            margin: 0 auto 24px;
+            background: rgba(255, 100, 100, 0.15);
+            color: #ff6464;
+            box-shadow: 0 0 30px rgba(255, 100, 100, 0.2);
+        }
+        .result-card h1 {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+            color: var(--color-text);
+        }
+        .result-card p {
+            color: var(--color-text-light);
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+        .result-card .btn {
+            margin-top: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-page">
+        <div class="result-card">
+            <div class="result-icon">✕</div>
+            <h1>Plata a fost anulată</h1>
+            <p>Comanda ta nu a fost finalizată. Nu s-a efectuat nicio plată.</p>
+            <p>Poți încerca din nou oricând sau ne poți contacta direct pe Facebook.</p>
+            <a href="index.html#comanda" class="btn btn-primary">Încearcă din nou</a>
+        </div>
+    </div>
+</body>
+</html>

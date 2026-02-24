@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Am scris despre tine! – Andreea Buiuc-Țipișcă</title>
+    <meta name="description" content="Am scris despre tine! – primul volum de beletristică semnat de Andreea Buiuc-Țipișcă. Povești reale, sincere și asumate. Comandă acum!">
+    <meta property="og:title" content="Am scris despre tine! – Andreea Buiuc-Țipișcă">
+    <meta property="og:description" content="Nu idealizează nimic. Nu promite lecții. Dar s-ar putea să te regăsești în paginile ei.">
+    <meta property="og:image" content="images/book-cover.jpg">
+    <meta property="og:type" content="product">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Neon Particle Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">Am scris despre tine!</a>
+            <ul class="nav-links">
+                <li><a href="#despre-carte">Cartea</a></li>
+                <li><a href="#despre-autoare">Autoarea</a></li>
+                <li><a href="#comanda" class="btn-nav">Comandă acum</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Meniu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content" data-animate="fade-right">
+                <p class="hero-subtitle">Un volum de beletristică de</p>
+                <h1 class="hero-title neon-text">„Am scris<br>despre tine!"</h1>
+                <p class="hero-author">Andreea Buiuc-Țipișcă</p>
+                <p class="hero-tagline" id="heroTagline"></p>
+                <div class="hero-actions">
+                    <a href="#comanda" class="btn btn-primary btn-glow pulse-btn">Comandă cartea</a>
+                    <a href="#despre-carte" class="btn btn-outline">Descoperă mai mult</a>
+                </div>
+
+                <!-- Social Proof -->
+                <div class="social-proof" data-animate="fade-up">
+                    <div class="proof-avatars">
+                        <div class="avatar">A</div>
+                        <div class="avatar">M</div>
+                        <div class="avatar">I</div>
+                        <div class="avatar">+</div>
+                    </div>
+                    <p>Citită și apreciată de sute de cititori</p>
+                </div>
+            </div>
+            <div class="hero-image" data-animate="fade-left">
+                <div class="book-showcase floating">
+                    <div class="book-glow"></div>
+                    <img src="images/book-cover.jpg" alt="Am scris despre tine! – Coperta cărții" class="book-cover-img">
+                    <div class="book-badge neon-badge">Editura QUADRAT</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>Descoperă</span>
+        </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-animate="fade-up">
+                    <span class="stat-number" data-count="15">0</span>
+                    <span class="stat-label">Ani de experiență</span>
+                </div>
+                <div class="stat-item" data-animate="fade-up">
+                    <span class="stat-number" data-count="1">0</span>
+                    <span class="stat-label">Volum de suflet</span>
+                </div>
+                <div class="stat-item" data-animate="fade-up">
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Povești ascultate</span>
+                </div>
+                <div class="stat-item" data-animate="fade-up">
+                    <span class="stat-number" data-count="1000">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Emoții trăite</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Book Section -->
+    <section class="section about-book" id="despre-carte">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2 class="section-title">Despre carte</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-book-content">
+                <div class="about-book-text" data-animate="fade-right">
+                    <blockquote class="book-quote">
+                        „Am scris despre tine" nu idealizează nimic. Nu promite lecții. Nu învață pe nimeni ce e iubirea. Dar s-ar putea să te regăsești în paginile ei, acolo unde gândurile nu sunt niciodată perfect așezate – doar sincere.
+                    </blockquote>
+                    <p>Andreea Buiuc-Țipișcă scrie așa cum trăiește: <strong>direct, asumat și fără să-și ceară scuze pentru adevăr</strong>.</p>
+                    <p>S-ar putea să te doară. Sau să te elibereze. Ori, cel mai probabil, amândouă.</p>
+                    <p>După 15 ani de comunicare în sistemul public și privat, autoarea a auzit și ascultat multe povești. Ce a scris în această carte nu sunt bârfe – <strong>sunt povești reale</strong>.</p>
+                    <div class="book-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Autoare</span>
+                            <span class="detail-value">Andreea Buiuc-Țipișcă</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Editura</span>
+                            <span class="detail-value">QUADRAT</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Gen</span>
+                            <span class="detail-value">Beletristică</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-book-gallery" data-animate="fade-left">
+                    <img src="images/book-photo-1.jpg" alt="Cartea Am scris despre tine" class="gallery-img tilt-hover">
+                    <img src="images/book-photo-2.jpg" alt="Pagini din carte" class="gallery-img tilt-hover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pull Quote / Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <div class="impact-text" data-animate="scale-in">
+                <span class="impact-quote-mark">"</span>
+                <p class="impact-quote">Chiar dacă este primul meu volum de beletristică, vă garantez că am auzit și ascultat multe povești. Ce am scris în această carte nu sunt bârfe – sunt povești reale.</p>
+                <p class="impact-author">— Andreea Buiuc-Țipișcă</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Author Section -->
+    <section class="section about-author" id="despre-autoare">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2 class="section-title">Despre autoare</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="author-content">
+                <div class="author-image" data-animate="fade-right">
+                    <img src="images/author.jpg" alt="Andreea Buiuc-Țipișcă" class="author-photo tilt-hover">
+                </div>
+                <div class="author-text" data-animate="fade-left">
+                    <h3>Andreea Buiuc-Țipișcă</h3>
+                    <p>Cu o experiență de peste 15 ani în comunicare, atât în sistemul public cât și privat, Andreea a auzit și ascultat nenumărate povești. „Am scris despre tine!" este primul ei volum de beletristică – o colecție de povești reale, scrise cu sinceritate și curaj.</p>
+                    <p>Scrie așa cum trăiește: direct și asumat, fără filtre și fără să-și ceară scuze pentru adevăr.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="section highlights">
+        <div class="container">
+            <div class="highlights-grid">
+                <div class="highlight-card" data-animate="fade-up">
+                    <div class="highlight-icon">"</div>
+                    <p>Povești reale scrise cu sinceritate</p>
+                </div>
+                <div class="highlight-card" data-animate="fade-up">
+                    <div class="highlight-icon">✦</div>
+                    <p>Primul volum de beletristică al autoarei</p>
+                </div>
+                <div class="highlight-card" data-animate="fade-up">
+                    <div class="highlight-icon">♡</div>
+                    <p>S-ar putea să te doară. Sau să te elibereze.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content" data-animate="scale-in">
+                <h2>Ești gata să descoperi poveștile?</h2>
+                <p>Fiecare pagină te aduce mai aproape de adevăr.</p>
+                <a href="#comanda" class="btn btn-primary btn-glow btn-lg">Comandă acum</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="section order-section" id="comanda">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2 class="section-title">Comandă cartea</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Completează formularul de mai jos și alege metoda de plată preferată.</p>
+            </div>
+
+            <div class="order-layout">
+                <!-- Order Form -->
+                <div class="order-form-wrapper" data-animate="fade-right">
+                    <form id="orderForm" class="order-form">
+                        <h3 class="form-section-title">Date livrare</h3>
+
+                        <div class="form-group">
+                            <label for="name">Nume complet *</label>
+                            <input type="text" id="name" name="name" required placeholder="ex: Maria Popescu">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="ex: maria@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="ex: 0740 123 456">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Adresă livrare *</label>
+                            <textarea id="address" name="address" required placeholder="Strada, număr, bloc, scară, apartament" rows="2"></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">Oraș *</label>
+                                <input type="text" id="city" name="city" required placeholder="ex: Botoșani">
+                            </div>
+                            <div class="form-group">
+                                <label for="county">Județ *</label>
+                                <input type="text" id="county" name="county" required placeholder="ex: Botoșani">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postalCode">Cod poștal *</label>
+                            <input type="text" id="postalCode" name="postalCode" required placeholder="ex: 710000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Observații (opțional)</label>
+                            <textarea id="notes" name="notes" placeholder="Mesaj dedicație, instrucțiuni livrare, etc." rows="2"></textarea>
+                        </div>
+
+                        <!-- Payment Method Selection -->
+                        <h3 class="form-section-title">Metodă de plată</h3>
+
+                        <div class="payment-methods">
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="stripe" checked>
+                                <div class="payment-option-content">
+                                    <div class="payment-option-header">
+                                        <span class="payment-icon">💳</span>
+                                        <span class="payment-name">Card bancar (Stripe)</span>
+                                    </div>
+                                    <p class="payment-desc">Plată securizată cu cardul prin Stripe</p>
+                                </div>
+                            </label>
+
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="transfer">
+                                <div class="payment-option-content">
+                                    <div class="payment-option-header">
+                                        <span class="payment-icon">🏦</span>
+                                        <span class="payment-name">Transfer bancar</span>
+                                    </div>
+                                    <p class="payment-desc">Transfer direct în contul bancar</p>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Bank Transfer Details (shown when transfer is selected) -->
+                        <div class="bank-details" id="bankDetails" style="display: none;">
+                            <h4>Detalii transfer bancar</h4>
+                            <div class="bank-info">
+                                <div class="bank-row">
+                                    <span class="bank-label">Titular cont:</span>
+                                    <span class="bank-value" id="bankHolder">ANDREEA BUIUC-ȚIPIȘCĂ</span>
+                                    <button type="button" class="copy-btn" data-copy="bankHolder" title="Copiază">📋</button>
+                                </div>
+                                <div class="bank-row">
+                                    <span class="bank-label">IBAN:</span>
+                                    <span class="bank-value" id="bankIban">RO00 XXXX 0000 0000 0000 0000</span>
+                                    <button type="button" class="copy-btn" data-copy="bankIban" title="Copiază">📋</button>
+                                </div>
+                                <div class="bank-row">
+                                    <span class="bank-label">Bancă:</span>
+                                    <span class="bank-value" id="bankName">Numele Băncii</span>
+                                    <button type="button" class="copy-btn" data-copy="bankName" title="Copiază">📋</button>
+                                </div>
+                            </div>
+                            <p class="bank-note">* Vă rugăm să includeți numele complet în descrierea transferului. Comanda va fi procesată după confirmarea plății.</p>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit btn-glow" id="submitBtn">
+                            <span id="btnText">Plasează comanda</span>
+                            <span id="btnLoading" style="display:none;">Se procesează...</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary-wrapper" data-animate="fade-left">
+                    <div class="order-summary">
+                        <img src="images/book-cover.jpg" alt="Am scris despre tine!" class="summary-book-img">
+                        <h3>„Am scris despre tine!"</h3>
+                        <p class="summary-author">Andreea Buiuc-Țipișcă</p>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row">
+                            <span>Carte (1 buc.)</span>
+                            <span class="summary-price" id="bookPrice">50 RON</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Livrare</span>
+                            <span class="summary-price" id="shippingPrice">15 RON</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-row summary-total">
+                            <span>Total</span>
+                            <span class="summary-price" id="totalPrice">65 RON</span>
+                        </div>
+                        <p class="summary-note">Livrare prin curier în toată România</p>
+                    </div>
+
+                    <div class="local-pickup">
+                        <h4>Disponibilă și local</h4>
+                        <p>Dacă sunteți din <strong>Botoșani</strong>, cartea se găsește la:</p>
+                        <ul>
+                            <li>Librăria Luceafărul</li>
+                            <li>Salon &amp; Academy Carmen Isac</li>
+                        </ul>
+                        <p>Sau printr-un mesaj privat pe <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal" style="display: none;">
+        <div class="modal">
+            <div class="modal-icon">✓</div>
+            <h3>Comandă plasată cu succes!</h3>
+            <p id="successMessage">Mulțumim pentru comandă! Vei primi un email de confirmare în curând.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Închide</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p class="footer-title">„Am scris despre tine!"</p>
+                    <p>Andreea Buiuc-Țipișcă</p>
+                    <p>Editura QUADRAT</p>
+                </div>
+                <div class="footer-contact">
+                    <p>Contact și comenzi:</p>
+                    <a href="https://facebook.com" target="_blank" rel="noopener">Facebook – Mesaj privat</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Andreea Buiuc-Țipișcă. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="script.js"></script>
+</body>
+</html>
